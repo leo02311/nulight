@@ -1,0 +1,33 @@
+{
+  "logo": "/images/logo.svg",
+  "logo0": "/images/logo0.svg",
+  "logoM": "/images/logo0-m.svg",
+  "objects":[
+    {
+      "link":"https://www.facebook.com/profile.php?id=100071006810531&locale=zh_TW",
+      "text":"新力光官方facebook"
+  },
+  {
+    "link":"https://lin.ee/NdJHVfL",
+    "text":"新力光官方LINE"
+  }
+],
+  "items": [
+    {
+      "link": "/",
+      "text": "最新消息"
+    },
+    {
+      "link": "/about/",
+      "text": "關於我們"
+    },
+    {
+      "link": "/product/",
+      "text": "產品服務"
+    },
+    {
+      "link": "/contact/",
+      "text": "聯絡我們"
+    }
+  ]
+}

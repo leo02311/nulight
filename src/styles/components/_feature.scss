@@ -1,0 +1,407 @@
+/********** 
+  9. Feature Page and Section Styles
+**********/
+.color{
+  background-color: rgba(154, 154, 154, 0.566);
+}
+
+.table {
+  width: 100vw;
+  height: 100px;
+  background-color: #d4e5ff;
+  display: flex;
+  align-items: center;
+}
+
+.table .monitor-wrapper {
+  background: #050321;
+  width: 100vw;
+  height: 80px;
+  box-shadow: 0px 2px 2px 2px rgba(0, 0, 0, 0.3);
+  display: flex;
+  align-items: center;
+}
+
+.table .monitor-wrapper .monitor {
+  height: 50px;
+  background-color: #344151;
+  overflow: hidden;
+  white-space: nowrap;
+  box-shadow: inset 0px 5px 10px 2px rgba(0, 0, 0, 0.3);
+  display: flex;
+  align-items: center;
+}
+
+.table .monitor-wrapper .monitor p {
+  position: relative;
+  display: flex;
+  animation: move 10s infinite linear;
+  color: #EBB55F;
+  background-color: transparent;
+  align-items: center;
+  margin: 0;
+  font-size: 1.8rem;
+  @include media-breakpoint-down-md {
+      font-size: 1.6rem;
+  
+      @include media-breakpoint-down-sm {
+        font-size: 1.2rem;
+      }
+    }
+}
+
+@keyframes move {
+  0% {
+      transform: translateX(100%);
+    }
+  
+    100% {
+      transform: translateX(-100%);
+    }
+}
+
+.feature,
+.feature-two {
+  position: relative;
+  overflow: hidden;
+      h2 {
+          @include media-breakpoint-down-lg {
+            font-size: 2rem;
+      
+            @include media-breakpoint-down-sm {
+              font-size: 1.75rem;
+            }
+          }
+        }
+  .z{
+    padding-bottom: 1rem!important;
+  }
+  .section-header {
+    padding-top: $base-padding * 3 !important;
+    padding-bottom: $base-padding * 8;
+    
+    @include media-breakpoint-down-xxl {
+      
+      padding-bottom: $base-padding * 5;
+    }
+    @include media-breakpoint-down-sm {
+      padding-top: $base-padding * 2 !important;
+      padding: $base-padding * 2.2 0 $base-padding * 2.5;
+    }
+    h3{
+      @include media-breakpoint-down-sm {
+          font-size: 1.5rem;
+        }
+    }
+    
+    p {
+      margin: 0;
+      font-weight: 700;
+      @include media-breakpoint-down-sm {
+          font-size: 1.2rem;
+        }
+      
+    }
+  }
+
+  .bg {
+    height: 100vh;
+    overflow: hidden;
+    .base{
+      max-width: 100%;
+      width: 100%;
+      height: auto;
+      display: block;
+      position: absolute;
+      object-fit: cover;
+      margin-left: auto;
+      margin-right: auto;
+      object-position: left bottom;
+      @include media-breakpoint-down-lg {
+          height: 100%;
+          width: auto;
+        }
+
+    } 
+    .text{
+      max-height: 90%;
+      width: auto;
+      height: auto;
+      display: block;
+      margin: auto;
+      position: absolute;
+      @include media-breakpoint-down-sm {
+          max-width: 70%;
+        }
+    }
+    .card-image {
+      position: absolute;
+      bottom: 4%;
+      right: 3%;
+      a{
+        z-index: -2;
+      }
+      img{
+        border-radius: 99em;
+        @include media-breakpoint-down-xl {
+            max-width: 110%;
+          }
+        @include media-breakpoint-down-lg {
+            max-width: 100%;
+          }
+        @include media-breakpoint-down-md {
+            max-width: 90%;
+          }
+        @include media-breakpoint-down-sm {
+            max-width: 70%;
+        }
+      }
+    }
+  }
+  &-item-banner {
+    position: relative;
+    z-index: 1;
+    .b {
+        width: 100%;
+        padding-top: 130%;
+        position: relative;
+        @include media-breakpoint-down-md {
+            padding-top: 100%;
+          }
+      }
+    .b169{
+      width: 100%;
+      padding-top: 56.25%;
+      position: relative;
+      @include media-breakpoint-down-md {
+        padding-top: 100%;
+      }
+    }
+    >img{
+      @include media-breakpoint-down-sm {
+          min-width: 400px;
+      
+        }
+    }
+    
+    .pic-image{
+      float: left;
+      z-index: 1;
+      img {
+          max-width: 100%;
+        }
+    }
+    .f{
+      img {
+          max-width: 100%;
+          border-radius: 99em;
+          &:hover {
+            border-radius:0;
+            transform: scale(1.5);
+            -webkit-transition-duration: 1s;
+            -moz-transition-duration: 1s;
+            -o-transition-duration: 1s;
+            transition-duration: 1s;
+          }
+          @include media-breakpoint-down-md {
+            max-width: 75%;
+          }
+      
+          @include media-breakpoint-down-sm {
+            max-width: 50%;
+          }
+        }
+    }
+  }
+
+  &-item-content {
+    .card-image {
+        z-index: 1;
+    
+        img {
+          max-width: 100%;
+          @include media-breakpoint-down-lg {
+              max-width: 80%;
+            }
+          @include media-breakpoint-down-md {
+            max-width: 60%;
+          }
+        }
+      }
+    h2 {
+      font-size: $base-font-size * 2.8;
+      padding-right: $base-padding * 10;
+      margin-bottom: $base-margin * 2.5;
+
+      @include media-breakpoint-down-xl {
+        font-size: $base-font-size * 2;
+        padding-right: $base-padding * 0;
+        margin-bottom: $base-margin * 1.5;
+      }
+
+      @include media-breakpoint-down-sm {
+        font-size: $base-font-size * 1.9;
+        margin-bottom: $base-margin * 1.25;
+      }
+    }
+
+    p {
+      font-family: 'Noto Sans TC', sans-serif;
+      margin-bottom: $base-margin * 0.7;
+      font-size: 18px;
+      line-height: 30px;
+      letter-spacing: -0.8px;
+      @include media-breakpoint-down-sm {
+        font-size: $base-font-size * 1.1;
+        line-height: 29.7px;
+      }
+    }
+
+    ul {
+      padding-left: $base-padding;
+
+      li {
+        color: $color-text-light;
+        font-size: 20px;
+        line-height: 33px;
+        list-style: disc;
+        margin-bottom: $base-margin * 1.3;
+        font-weight: 500;
+        letter-spacing: -0.8px;
+
+        @include media-breakpoint-down-sm {
+          font-size: $base-font-size * 1.1;
+          margin-bottom: $base-margin * 1;
+        }
+      }
+    }
+  }
+
+  /********** 
+  start feature-hero + feature-hero-two section
+  **********/
+
+  &-hero,
+  &-hero-two {
+    background: $color-gray-dark;
+    padding: $base-padding * 8 0 $base-padding * 4;
+    overflow: hidden;
+
+    @include media-breakpoint-down-lg {
+      padding: $base-padding * 9 0 $base-padding * 0;
+      text-align: center;
+    }
+
+    @include media-breakpoint-down-sm {
+      padding: $base-padding * 8.5 0 $base-padding * 0;
+    }
+
+    &-content {
+      h1 {
+        margin-bottom: $base-margin * 1.5;
+
+        @include media-breakpoint-down-xxl {
+          font-size: $base-font-size * 3.9;
+        }
+
+        @include media-breakpoint-down-xl {
+          font-size: $base-font-size * 3.2;
+          line-height: 60px;
+        }
+
+        @include media-breakpoint-down-lg {
+          font-size: $base-font-size * 3.9;
+          line-height: 70px;
+        }
+
+        @include media-breakpoint-down-md {
+          font-size: $base-font-size * 3.5;
+        }
+
+        @include media-breakpoint-down-sm {
+          font-size: $base-font-size * 2.5;
+          line-height: 50px;
+        }
+      }
+
+      p {
+        font-size: $base-font-size * 1.3;
+        font-weight: 500;
+        line-height: 36.3px;
+        letter-spacing: -0.4px;
+        padding-right: 50px;
+        padding-right: $base-padding * 9;
+        margin-bottom: $base-margin * 3.1;
+
+        @include media-breakpoint-down-xxl {
+          padding-right: $base-padding * 5;
+        }
+
+        @include media-breakpoint-down-xl {
+          padding-right: $base-padding * 0;
+        }
+
+        @include media-breakpoint-down-lg {
+          padding: $base-padding * 0 $base-padding * 5;
+        }
+
+        @include media-breakpoint-down-md {
+          padding: $base-padding * 0 $base-padding * 0;
+        }
+      }
+    }
+
+    &-banner {
+      position: relative;
+
+      img {
+        z-index: 1;
+        max-width: 100%;
+      }
+
+    }
+  }
+
+  &-hero-two {
+    background: $color-secondary;
+    padding: $base-padding * 9 0 $base-padding * 4;
+
+    @include media-breakpoint-down-lg {
+      padding: $base-padding * 10 0 $base-padding * 1;
+    }
+
+    @include media-breakpoint-down-sm {
+      padding: $base-padding * 8.4 0 $base-padding * 1;
+    }
+
+    &-content {
+      h1 {
+        padding-right: $base-padding * 2;
+
+        @include media-breakpoint-down-xxl {
+          padding-right: $base-padding * 0;
+        }
+
+        @include media-breakpoint-down-xl {
+          padding-right: $base-padding * 0;
+          font-size: $base-font-size * 3.5;
+        }
+
+        @include media-breakpoint-down-sm {
+          font-size: $base-font-size * 2.5;
+          line-height: 50px;
+        }
+      }
+    }
+
+    &-banner {
+      position: relative;
+
+      .shape {
+        top: -6%;
+        right: 0%;
+      }
+    }
+  }
+
+}

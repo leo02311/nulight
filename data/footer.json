@@ -1,0 +1,85 @@
+{
+  "logo": "/images/footer-logo.svg",
+  "logo_url": "/",
+  "infos": [
+    {
+      "text": "地址:新竹縣關西鎮石岡子602號"
+    },
+    {
+      "text": "統編:94092740"
+    },
+    {
+      "text": "郵箱:pyuma88@gmail.com"
+    },
+    {
+      "text": "手機:0905-265-825"
+    },
+    {
+      "text": "電話:03-5860808"
+    },
+    {
+      "text": "載入中",
+      "id": "viewers"
+    }
+  ],
+  "copyright": "新力光彩繪玻璃公司",
+  "social": [
+    {
+      "link": "https://www.facebook.com/profile.php?id=100071006810531&locale=zh_TW",
+      "social_icon": "ph-facebook-logo"
+    },
+    {
+      "link": "https://lin.ee/NdJHVfL",
+      "social_icon": "ph-line-logo"
+    }
+  ],
+  "sections": [
+    {
+      "title": "主頁",
+      "links": [
+        {
+          "link": "/",
+          "text": "首頁"
+        },
+        {
+          "link": "/product",
+          "text": "產品服務"
+        },
+        {
+          "link": "/about",
+          "text": "關於我們"
+        }
+      ]
+    },
+    {
+      "title": "社群",
+      "links": [
+        {
+          "link": "https://lin.ee/NdJHVfL",
+          "text": "Line"
+        },
+        {
+          "link": "https://www.facebook.com/profile.php?id=100071006810531&locale=zh_TW",
+          "text": "Facebook"
+        },
+        {
+          "link": "https://www.instagram.com/nulight0808/",
+          "text": "Instagram"
+        },
+        {
+          "link": "https://www.youtube.com/@NuLight0808",
+          "text": "Youtube"
+        }
+      ]
+    },
+    {
+      "title": "公司",
+      "links": [
+        {
+          "link": "/contact",
+          "text": "聯絡我們"
+        }
+      ]
+    }
+  ]
+}

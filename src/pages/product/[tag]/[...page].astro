@@ -1,0 +1,46 @@
+---
+import BlogList from "@components/product/list";
+import BlogPagination from "@components/product/pagination";
+import ProductHero from "@components/product/hero/hero";
+import Layout from "@layouts/Layout.astro";
+import { getCollection, getEntryBySlug } from "astro:content";
+
+export async function getStaticPaths({ paginate }: { paginate: Function }) {
+  const tags: Record<string, any> = {};
+  const page = await getEntryBySlug("pages", "product");
+  const posts = await getCollection("product");
+  posts.forEach(({ data }) =>
+    data.tags.forEach((tag: string) => (tags[tag] = true))
+  );
+
+  return Object.keys(tags).map((tag) => {
+    const filteredPosts = posts.filter(({ data }) => data.tags.includes(tag));
+    return paginate(filteredPosts, {
+      params: { tag },
+      pageSize: page.data.page_size,
+    });
+  });
+}
+
+const tag = Astro.params.tag ?? "";
+const page = (await getEntryBySlug("pages", "product")).data;
+const tagTitle = tag[0].toUpperCase() + tag.slice(1);
+
+const pagination = Astro.props.page;
+const filteredPosts = pagination.data;
+
+const id =
+  tagTitle == "Stained glass"
+    ? 1
+    : tagTitle == "Fused glass"
+    ? 2
+    : tagTitle == "Colored glass mosaic"
+    ? 3
+    : 0;
+---
+
+<Layout title={tagTitle} seo={page.seo}>
+  <ProductHero block={page.content_blocks[0]} id={id} />
+  <BlogList page={page} posts={filteredPosts} />
+  <BlogPagination pagination={pagination} tag={tag} />
+</Layout>

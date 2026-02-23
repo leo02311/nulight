@@ -1,0 +1,25 @@
+# Metadata about this component, to be used in the CMS
+spec:
+  structures:
+    - content_blocks
+  label: Global Card
+  description: Global Card section
+  icon: "apps"
+  tags: ["card"]
+
+# Defines the structure of this component, as well as the default values
+blueprint:
+  title: title
+  images:
+    - image: /images/about/aboutfeature-two.png
+      image_alt: People working
+      title: One mission to make the better marketing
+      description: We believe that a good email marketing strategy is the key to growth. So we’re helping you grow your business with tools and resources that make email marketing easy.
+    - image: /images/about/aboutfeature-three.png
+      image_alt: Group of people looking at a computer
+      title: One mission to make the better marketing
+      description: We believe that a good email marketing strategy is the key to growth. So we’re helping you grow your business with tools and resources that make email marketing easy.
+    - image: /images/about/aboutfeature-four.png
+      image_alt: Staff group photo
+      title: One mission to make the better marketing
+      description: We believe that a good email marketing strategy is the key to growth. So we’re helping you grow your business with tools and resources that make email marketing easy.

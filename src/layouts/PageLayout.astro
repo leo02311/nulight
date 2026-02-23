@@ -1,0 +1,42 @@
+---
+import Page from "@shared/page";
+import Layout, { SEOProps } from "./Layout.astro";
+import HomeNews from "@components/home/news/news";
+
+type Props = {
+  frontmatter: {
+    title: string;
+    content_blocks: Array<Record<string, any>>;
+    seo?: SEOProps;
+  };
+};
+
+if (!Astro.props.frontmatter) {
+  throw new Error("Page frontmatter must be defined");
+}
+
+const props = Astro.props.frontmatter;
+
+let e = false;
+const a = [];
+const b = [];
+if (props.title === "Home") {
+  e = true;
+  var mds = await Astro.glob("../content/news/*.md");
+  mds.sort(
+    (a, b) => Date.parse(b.frontmatter.date) - Date.parse(a.frontmatter.date)
+  );
+
+  for (const Item of mds) {
+    a.push(Item.frontmatter);
+    b.push(Item.compiledContent());
+  }
+} else {
+  e = false;
+}
+---
+
+<Layout {...props}>
+  <Page contentBlocks={props.content_blocks} />
+  {e ? <HomeNews fs={a} cs={b} /> : null}
+</Layout>

@@ -1,0 +1,32 @@
+{
+	"site_name": "新力光彩繪玻璃公司",
+	"site_title": "新力光彩繪玻璃公司",
+	"description": "新力光彩繪玻璃公司，專精於彩繪鑲嵌玻璃、彩色玻璃馬賽克、熔合玻璃設計製作等，陸續承接國內各型教堂彩繪玻璃工程及已逾數十件及其他彩色玻璃製品。",
+	"author": "Nu-light workshop",
+	"author_email": "pyuma88@gmail.com",
+	"images": [
+		{
+			"image": "/images/_screenshot.png",
+			"description": "新力光彩繪玻璃公司，專精於彩繪鑲嵌玻璃、彩色玻璃馬賽克、熔合玻璃設計製作等，陸續承接國內各型教堂彩繪玻璃工程及已逾數十件及其他彩色玻璃製品。",
+			"height": 90,
+			"width": 160
+		}
+	],
+	"_structures": {
+		"images": {
+			"style": "select",
+			"values": [
+				{
+					"label": "Image",
+					"icon": "image",
+					"value": {
+						"image": "/images/_screenshot.png",
+						"description": "新力光彩繪玻璃公司，專精於彩繪鑲嵌玻璃、彩色玻璃馬賽克、熔合玻璃設計製作等，陸續承接國內各型教堂彩繪玻璃工程及已逾數十件及其他彩色玻璃製品。",
+						"height": 90,
+						"width": 160
+					}
+				}
+			]
+		}
+	}
+}

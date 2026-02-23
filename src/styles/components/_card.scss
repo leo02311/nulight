@@ -1,0 +1,134 @@
+:root {
+    --red: #ef233c;
+    --darkred: #c00424;
+    --platinum: #e5e5e5;
+    --black: #2b2d42;
+    --white: #fff;
+    --thumb: #edf2f4;
+}
+.cards {
+    display: flex;
+    list-style: none;
+    overflow-x: scroll;
+    -ms-scroll-snap-type: x mandatory;
+    scroll-snap-type: x mandatory;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    flex: 0 0 100%;
+    padding: 30px;
+    background: var(--white);
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 15%);
+    scroll-snap-align: start;
+    transition: all 0.2s;
+    color: var(--bs-black);
+    height: 400px;
+    @include media-breakpoint-down-sm {
+            padding: 15px;
+        }
+
+    &:not(:last-child) {
+        margin-right: 10px;
+    }
+
+    &:hover {
+        color: var(--white);
+        background: var(--red);
+        .card-title{
+            color: var(--white);
+        }
+        .card-content{
+            p{
+                color: var(--white);
+            }
+        }
+    }
+    .card-title {
+        font-size: 20px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        display: -webkit-box;    
+        -webkit-line-clamp: 2;    
+        -webkit-box-orient: vertical;
+        @include media-breakpoint-down-sm {
+            font-size: 17px;
+        }
+    }
+    .card-img{
+        height: 200px;
+        align-content: center;
+        img{
+            max-height: 200px;
+        }
+        
+    }
+    .card-content {
+        margin: 20px 0;
+        max-width: 85%;
+        @include media-breakpoint-down-sm {
+            margin: 13px 0;
+            p{
+                font-size: 13px;
+            }
+        }
+    }
+}
+
+.card-paragraph{
+    word-wrap: break-word;
+    a{
+        display: block;
+    }    
+}
+
+.cards {
+    &::-webkit-scrollbar {
+        height: 12px;
+    }
+
+    &::-webkit-scrollbar-thumb,
+    &::-webkit-scrollbar-track {
+        border-radius: 92px;
+    }
+
+    &::-webkit-scrollbar-thumb {
+        background: var(--darkred);
+    }
+
+    &::-webkit-scrollbar-track {
+        background: var(--thumb);
+    }
+}
+
+@media (min-width: 500px) {
+    .card {
+        flex-basis: calc(50% - 10px);
+
+        &:not(:last-child) {
+            margin-right: 20px;
+        }
+    }
+}
+
+@media (min-width: 700px) {
+    .card {
+        flex-basis: calc(calc(100% / 3) - 20px);
+
+        &:not(:last-child) {
+            margin-right: 30px;
+        }
+    }
+}
+
+@media (min-width: 1100px) {
+    .card {
+        flex-basis: calc(25% - 30px);
+
+        &:not(:last-child) {
+            margin-right: 40px;
+        }
+    }
+}

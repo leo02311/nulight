@@ -1,0 +1,24 @@
+---
+import BlogList from "@components/product/list";
+import BlogPagination from "@components/product/pagination";
+import ProductHero from "@components/product/hero/hero";
+import Layout, { Props as LayoutProps } from "@layouts/Layout.astro";
+import { getCollection, getEntryBySlug } from "astro:content";
+
+export async function getStaticPaths({ paginate }: { paginate: Function }) {
+  const posts = await getCollection("product");
+  const page = await getEntryBySlug("pages", "product");
+  return paginate(posts, { pageSize: page.data.page_size });
+}
+
+const page = await getEntryBySlug("pages", "product");
+const frontmatter = page.data as LayoutProps;
+const pagination = Astro.props.page;
+const { data: posts } = pagination;
+---
+
+<Layout {...frontmatter}>
+  <ProductHero block={page.data.content_blocks[0]} id={0} />
+  <BlogList posts={posts} page={page.data} />
+  <BlogPagination pagination={pagination} tag={undefined} />
+</Layout>

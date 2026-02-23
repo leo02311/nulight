@@ -1,0 +1,28 @@
+# Metadata about this component, to be used in the CMS
+spec:
+  structures:
+    - content_blocks
+  label: Global Services
+  description: Global Services section
+  icon: "apps"
+  tags: ["card"]
+
+# Defines the structure of this component, as well as the default values
+blueprint:
+  title: title
+  subtitle: sub
+  image1: /images/about/aboutfeature-four.jpg
+  image_alt1: pic
+  title1: title
+  description1: des
+  tag1: 1
+  image2: /images/about/aboutfeature-four.jpg
+  image_alt2: pic
+  title2: title
+  description2: des
+  tag2: 2
+  image3: /images/about/aboutfeature-four.jpg
+  image_alt3: pic
+  title3: title
+  description3: des
+  tag3: 3
